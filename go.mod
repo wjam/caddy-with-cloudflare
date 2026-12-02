@@ -1,6 +1,6 @@
 module github.com/wjam/caddy-with-cloudflare
 
-go 1.26.0
+go 1.27.4
 
 require (
 	github.com/caddy-dns/cloudflare v0.2.4
